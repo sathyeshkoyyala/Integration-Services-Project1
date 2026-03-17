@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="LOCALHOST_SQLDEVELOPER2025.SSIS"
+  DTS:DTSID="{5051CBF2-BAD0-4FA9-92FE-1E2C77A37D82}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=LOCALHOST\SQLDEVELOPER2025;Initial Catalog=SSIS;Provider=MSOLEDBSQL.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Integration Services Project1-{5051CBF2-BAD0-4FA9-92FE-1E2C77A37D82}LOCALHOST\SQLDEVELOPER2025.SSIS;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
